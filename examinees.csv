@@ -1,0 +1,6 @@
+examId,name,phone,roomNumber,wearingGlasses,deviceInfo,rfSignalDbm,cameraLensFound,status
+2026-1001,김민준,010-1111-2222,101호,false,미착용,-85.0,false,정상
+2026-1002,이서연,010-2222-3333,101호,true,일반 시력교정 안경,-82.0,false,정상
+2026-1003,박도윤,010-3333-4444,102호,true,두꺼운 뿔테(스마트안경 의심),-75.0,false,소명완료
+2026-1004,최지우,010-4444-5555,103호,true,Meta AI 글래스 추정,-38.0,true,부정행위적발
+2026-1005,정하늘,010-1234-5678,104호,true,AI글래스 의심,-40.0,true,부정행위적발
